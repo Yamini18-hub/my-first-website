@@ -1,16 +1,45 @@
 body {
   background-color: lightskyblue;
-font-family: Arial, sans-serif;
-font-size: 18px;
-color: #222222;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #222222;
 }
+
 h1 {
-    color: black;
-    text-align: center;
+  color: black;
+  text-align: center;
 }
+
 h2 {
-    color:darkblue;
+  color: darkblue;
 }
 
+.cards {
+  display: flex;
+  gap: 20px;
+}
 
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+}
 
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
