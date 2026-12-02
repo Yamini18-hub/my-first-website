@@ -1,4 +1,3 @@
-
 console.log("Hello from JavaScript!");
 
 let name = "Yamini";
@@ -12,8 +11,8 @@ console.log("I live in " + city);
 let button = document.getElementById("btn");
 let message = document.getElementById("message");
 
-button.addEventListener("click", function() {
-    message.textContent = "Hello, I just changed with JavaScript!";
+button.addEventListener("click", function () {
+  message.textContent = "Hello, I just changed with JavaScript!";
 });
 
 
@@ -40,7 +39,34 @@ console.log(colors.length);
 let testMarks = 50;
 
 if (testMarks >= 35) {
-    console.log("Pass");
+  console.log("Pass");
 } else {
-    console.log("Fail");
+  console.log("Fail");
 }
+
+
+// Loop
+let skills = ["HTML", "CSS", "JavaScript"];
+
+for (let i = 0; i < skills.length; i++) {
+  console.log(skills[i]);
+}
+
+
+// Form validation
+let form = document.getElementById("contactForm");
+let nameInput = document.getElementById("nameInput");
+let emailInput = document.getElementById("emailInput");
+let formMessage = document.getElementById("formMessage");
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  if (nameInput.value === "") {
+    formMessage.textContent = "Please enter your name.";
+  } else if (emailInput.value === "") {
+    formMessage.textContent = "Please enter your email.";
+  } else {
+    formMessage.textContent = "Thank you, " + nameInput.value + "!";
+  }
+});
